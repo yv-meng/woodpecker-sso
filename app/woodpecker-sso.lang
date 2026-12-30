@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: Woodpecker CI 的 TOS 认证网关、访问审计与 webhook 事件入口；把流水线/仓库/Agent/Cron/部署/密钥/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: Woodpecker CI 的 TOS 认证网关、访问审计与 webhook 事件入口；把流水线/仓库/Agent/Cron/部署/密钥/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: Woodpecker CI 的 TOS 认证网关、访问审计与 webhook 事件入口；把流水线/仓库/Agent/Cron/部署/密钥/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: Woodpecker CI 的 TOS 认证网关、访问审计与 webhook 事件入口；把流水线/仓库/Agent/Cron/部署/密钥/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Woodpecker CI Pipeline Hub"
+auth = "Awa"
+descript = "Woodpecker CI Pipeline Hub: TOS-authenticated gateway, access audit and webhook event bridge for Woodpecker CI. Normalizes pipeline, repository, agent, cron, deployment, secret, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/woodpecker-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
